@@ -1,0 +1,38 @@
+# Local dependencies and developer tools
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local sources, chat history, vector cache and evaluation artifacts
+data/
+reports/
+outputs/
+runtime/
+*.db*
+*.sqlite*
+*.npy
+*.npz
+*.jsonl
+*.xlsx
+*.docx
+*.zip
+*.gguf
+*.safetensors
+*.log
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.npmrc

@@ -1,0 +1,7 @@
+{
+ "name": "retail-assistant",
+ "private": true,
+ "scripts": {"build":"esbuild src/main.jsx --bundle --minify --outfile=static/app.js --legal-comments=external --external:/static/*"},
+ "dependencies": {"react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^0.562.0","@fontsource-variable/manrope":"^5.2.0"},
+ "devDependencies":{"esbuild":"^0.25.0"}
+}

@@ -1,0 +1,414 @@
+{
+  "bed65709ec0d4d7f": {
+    "family": "bed65709ec0d4d7f",
+    "edition": "2-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "d5d88e58dc356d55": {
+    "family": "d5d88e58dc356d55",
+    "edition": "1.0",
+    "starts": "2026-09-07",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "642cb92404149f62": {
+    "family": "642cb92404149f62",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Маркировка",
+    "owner": "Методолог · Маркировка"
+  },
+  "6acf9219496e3b38": {
+    "family": "quantity",
+    "edition": "0-03,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "2c54126e8f9db2fe": {
+    "family": "quantity",
+    "edition": "1-02,00",
+    "starts": "2026-12-01",
+    "status": "retired",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "b76decce7de64762": {
+    "family": "b76decce7de64762",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "466b4242354bc378": {
+    "family": "466b4242354bc378",
+    "edition": "1.0",
+    "starts": "2024-10-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "cashier",
+      "editor"
+    ],
+    "topic": "Маркировка",
+    "owner": "Методолог · Маркировка"
+  },
+  "9b76569796ac2cfb": {
+    "family": "9b76569796ac2cfb",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "1673315b498bd749": {
+    "family": "1673315b498bd749",
+    "edition": "0-02,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "a5acc524bf33e784": {
+    "family": "a5acc524bf33e784",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "3fd20ce50f4c1fe4": {
+    "family": "3fd20ce50f4c1fe4",
+    "edition": "0-15,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "ca5f906edbfebbcd": {
+    "family": "ca5f906edbfebbcd",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Склад",
+    "owner": "Методолог · Склад"
+  },
+  "e7c95d695c614698": {
+    "family": "e7c95d695c614698",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Склад",
+    "owner": "Методолог · Склад"
+  },
+  "7a9d6437eb892dc7": {
+    "family": "7a9d6437eb892dc7",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Учёт",
+    "owner": "Методолог · Учёт"
+  },
+  "a5a1fa43d91ee617": {
+    "family": "a5a1fa43d91ee617",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Маркировка",
+    "owner": "Методолог · Маркировка"
+  },
+  "2b69ca345a531634": {
+    "family": "2b69ca345a531634",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Маркировка",
+    "owner": "Методолог · Маркировка"
+  },
+  "6a3ae44939ec0e71": {
+    "family": "6a3ae44939ec0e71",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "cashier",
+      "editor"
+    ],
+    "topic": "Охрана труда",
+    "owner": "Методолог · Охрана труда"
+  },
+  "971943130385e92d": {
+    "family": "971943130385e92d",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "cashier",
+      "editor"
+    ],
+    "topic": "Торговый зал",
+    "owner": "Методолог · Торговый зал"
+  },
+  "09426b89fbdc6171": {
+    "family": "09426b89fbdc6171",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "ac591bf8f1955d06": {
+    "family": "ac591bf8f1955d06",
+    "edition": "0-05,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "03d8d176ed28550f": {
+    "family": "03d8d176ed28550f",
+    "edition": "0-01,10",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Склад",
+    "owner": "Методолог · Склад"
+  },
+  "e9e768530887d252": {
+    "family": "e9e768530887d252",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "b30d8b941272af40": {
+    "family": "b30d8b941272af40",
+    "edition": "1.0",
+    "starts": "2024-10-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Склад",
+    "owner": "Методолог · Склад"
+  },
+  "54f6df1078ec4bdc": {
+    "family": "54f6df1078ec4bdc",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "01fc23fb74bf5a0b": {
+    "family": "01fc23fb74bf5a0b",
+    "edition": "0-07,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "2222df22b8dc5de6": {
+    "family": "2222df22b8dc5de6",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "73f34da017bda5eb": {
+    "family": "73f34da017bda5eb",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "57962dfd214d1a44": {
+    "family": "57962dfd214d1a44",
+    "edition": "0-03,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "5cb005ac96136355": {
+    "family": "5cb005ac96136355",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "6c998009010abd17": {
+    "family": "6c998009010abd17",
+    "edition": "0-03,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "4a69288a3402caad": {
+    "family": "4a69288a3402caad",
+    "edition": "0-01,00",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "admin",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  },
+  "e970e6667acb6daa": {
+    "family": "e970e6667acb6daa",
+    "edition": "1.0",
+    "starts": "2026-12-01",
+    "status": "live",
+    "roles": [
+      "director",
+      "editor"
+    ],
+    "topic": "Приёмка",
+    "owner": "Методолог · Приёмка"
+  }
+}

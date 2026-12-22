@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<rect width="40" height="40" rx="12" fill="oklch(0.35 0.075 110)"/>
+<path d="M8 13 20 7l12 6-12 6Z" fill="oklch(0.92 0.17 118)"/>
+<path d="M8 16v11l10.5 5V21Z" fill="white"/>
+<path d="M21.5 21 32 16v11l-10.5 5Z" fill="oklch(0.86 0.16 120)"/>
+</svg>
